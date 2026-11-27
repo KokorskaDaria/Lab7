@@ -1,0 +1,7 @@
+[
+  {"guest": "  олена коваль  ", "nights": 3, "room_type": " SUITE ", "price": "1500", "status": " CONFIRMED "},
+  {"guest": "марія петренко", "nights": 4, "room_type": "Standard", "price": "950", "status": "confirmed"},
+  {"guest": "антон бойко", "nights": 2, "room_type": "Deluxe", "price": "1900", "status": "confirmed"},
+  {"guest": "іван шум", "nights": 7, "room_type": "suite", "price": "2000", "status": "cancelled"},
+  {"guest": "ірина ліс", "nights": 1, "room_type": "standard", "price": "950", "status": "pending"}
+]

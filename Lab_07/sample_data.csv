@@ -1,0 +1,6 @@
+guest,nights,room_type,price,status
+  олена коваль  ,3, SUITE ,1500, CONFIRMED 
+марія петренко,4,Standard,950,confirmed
+антон бойко,2,Deluxe,1900,confirmed
+іван шум,7,suite,2000,cancelled
+ірина ліс,1,standard,950,pending
